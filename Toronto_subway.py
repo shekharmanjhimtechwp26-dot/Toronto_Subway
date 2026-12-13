@@ -50,3 +50,12 @@ if st.button("Predict Delay"):
         st.success(f"Predicted Delay: **{prediction:.2f} minutes**")
     except Exception as e:
         st.error(f"Error making prediction: {e}")
+        import sys
+import sklearn
+import numpy
+import joblib
+
+print("Python:", sys.version)
+print("Scikit-learn:", sklearn.__version__)
+print("NumPy:", numpy.__version__)
+print("Joblib:", joblib.__version__)
